@@ -1,0 +1,44 @@
+{
+    "name": "medel/webhook-guard",
+    "description": "Zero-dependency PHP 8.1+ webhook security & reliability SDK: HMAC-SHA256 & Stripe-style replay protection, SQLite WAL idempotency deduplication, and exponential backoff retry queue.",
+    "type": "library",
+    "keywords": [
+        "webhook",
+        "hmac",
+        "idempotency",
+        "retry-queue",
+        "sqlite",
+        "security",
+        "php",
+        "automation",
+        "n8n",
+        "stripe",
+        "zero-dependencies"
+    ],
+    "homepage": "https://github.com/davidmedeel/medel-webhook-guard",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "David Medel",
+            "email": "hey@davidmedel.es",
+            "homepage": "https://davidmedel.es"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-pdo_sqlite": "Enables persistent SQLite WAL idempotency and retry queue storage."
+    },
+    "autoload": {
+        "psr-4": {
+            "Medel\\WebhookGuard\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/smoke.php"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
